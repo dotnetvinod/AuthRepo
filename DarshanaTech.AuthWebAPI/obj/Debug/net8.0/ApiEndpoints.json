@@ -1,0 +1,39 @@
+[
+  {
+    "ContainingType": "DarshanaTech.AuthWebAPI.Controllers.AuthController",
+    "Method": "BootstrapSuperAdmin",
+    "RelativePath": "api/auth/bootstrap-superadmin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "X-Bootstrap-Key",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "request",
+        "Type": "DarshanaTech.AuthWebAPI.Controllers.BootstrapSuperAdminRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DarshanaTech.AuthWebAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DarshanaTech.AuthWebAPI.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
